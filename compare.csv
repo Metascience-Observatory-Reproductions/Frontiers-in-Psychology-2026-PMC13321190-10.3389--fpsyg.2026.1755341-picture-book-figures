@@ -1,0 +1,501 @@
+figure,quantity,dot,child,published,generated,diff,tolerance,claimed,note
+Figure 5A,cross-AOI scanning frequency (x),1,1,33.391558,33.39147695434685,8.10e-05,3.04e-03,1,
+Figure 5A,comprehension score (y),1,1,13.132373,13.13242771816144,-5.47e-05,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),2,2,44.015026,44.01492721229844,9.88e-05,3.04e-03,1,
+Figure 5A,comprehension score (y),2,2,18.820879,18.820873735475082,5.26e-06,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),3,3,32.264739,32.26467559705235,6.34e-05,3.04e-03,1,
+Figure 5A,comprehension score (y),3,3,17.114132,17.114123104616333,8.90e-06,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),4,4,49.752854,49.752712818491794,1.41e-04,3.04e-03,1,
+Figure 5A,comprehension score (y),4,4,22.800684,22.800702860522808,-1.89e-05,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),5,5,38.491150,38.49102741654379,1.23e-04,3.04e-03,1,
+Figure 5A,comprehension score (y),5,5,15.010867,15.010844936874609,2.21e-05,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),6,6,59.798923,59.79863546041379,2.88e-04,3.04e-03,1,
+Figure 5A,comprehension score (y),6,6,19.854570,19.854551956231617,1.80e-05,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),7,7,51.988794,51.98868126205081,1.13e-04,3.04e-03,1,
+Figure 5A,comprehension score (y),7,7,20.035223,20.03519132571749,3.17e-05,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),8,8,33.960383,33.96028352505308,9.95e-05,3.04e-03,1,
+Figure 5A,comprehension score (y),8,8,18.702030,18.70202712097499,2.88e-06,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),9,9,52.778719,52.77856873126498,1.50e-04,3.04e-03,1,
+Figure 5A,comprehension score (y),9,9,23.974031,23.974039236591864,-8.24e-06,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),10,10,54.922804,54.92255876754169,2.45e-04,3.04e-03,1,
+Figure 5A,comprehension score (y),10,10,24.846728,24.84674936103626,-2.14e-05,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),11,11,54.450887,54.450640571404286,2.46e-04,3.04e-03,1,
+Figure 5A,comprehension score (y),11,11,15.940818,15.940805155341494,1.28e-05,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),12,12,22.000038,22.0,3.80e-05,3.04e-03,0,held at the bound 22 or 63
+Figure 5A,comprehension score (y),12,12,17.800007,17.799996180629233,1.08e-05,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),13,13,36.430413,36.43030107874513,1.12e-04,3.04e-03,1,
+Figure 5A,comprehension score (y),13,13,18.395952,18.39589943803399,5.26e-05,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),14,14,22.000038,22.0,3.80e-05,3.04e-03,0,held at the bound 22 or 63
+Figure 5A,comprehension score (y),14,14,10.999858,11.0,-1.42e-04,1.10e-03,0,held at the bound 11 or 26
+Figure 5A,cross-AOI scanning frequency (x),15,15,63.000289,63.0,2.89e-04,3.04e-03,0,held at the bound 22 or 63
+Figure 5A,comprehension score (y),15,15,17.067336,17.067332087031897,3.91e-06,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),16,16,47.248034,47.24781158433225,2.22e-04,3.04e-03,1,
+Figure 5A,comprehension score (y),16,16,19.637753,19.637721204755298,3.18e-05,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),17,17,39.658760,39.6586593675965,1.01e-04,3.04e-03,1,
+Figure 5A,comprehension score (y),17,17,16.956863,16.956954749319227,-9.17e-05,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),18,18,28.578891,28.57883696884822,5.40e-05,3.04e-03,1,
+Figure 5A,comprehension score (y),18,18,14.992491,14.992505848621413,-1.48e-05,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),19,19,34.109153,34.10905710848393,9.59e-05,3.04e-03,1,
+Figure 5A,comprehension score (y),19,19,15.060569,15.06063178102126,-6.28e-05,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),20,20,34.796572,34.79650180581915,7.02e-05,3.04e-03,1,
+Figure 5A,comprehension score (y),20,20,20.403469,20.403502013216357,-3.30e-05,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),21,21,52.495543,52.49526813052147,2.75e-04,3.04e-03,1,
+Figure 5A,comprehension score (y),21,21,17.929307,17.929374407796985,-6.74e-05,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),22,22,46.714370,46.71423012358238,1.40e-04,3.04e-03,1,
+Figure 5A,comprehension score (y),22,22,14.109777,14.10976211780691,1.49e-05,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),23,23,58.603089,58.602776337492415,3.13e-04,3.04e-03,1,
+Figure 5A,comprehension score (y),23,23,19.935933,19.935993398426888,-6.04e-05,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),24,24,41.876270,41.87608101051547,1.89e-04,3.04e-03,1,
+Figure 5A,comprehension score (y),24,24,22.402201,22.40223758650401,-3.66e-05,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),25,25,22.000038,22.0,3.80e-05,3.04e-03,0,held at the bound 22 or 63
+Figure 5A,comprehension score (y),25,25,12.237445,12.237490206639226,-4.52e-05,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),26,26,55.021356,55.021064636365374,2.91e-04,3.04e-03,1,
+Figure 5A,comprehension score (y),26,26,22.998580,22.998587399071567,-7.40e-06,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),27,27,55.492511,55.49236327136057,1.48e-04,3.04e-03,1,
+Figure 5A,comprehension score (y),27,27,21.029400,21.029491291048444,-9.13e-05,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),28,28,44.431587,44.43145286026055,1.34e-04,3.04e-03,1,
+Figure 5A,comprehension score (y),28,28,17.248237,17.24827583295686,-3.88e-05,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),29,29,50.265688,50.26548831572165,2.00e-04,3.04e-03,1,
+Figure 5A,comprehension score (y),29,29,23.326909,23.32697519742849,-6.62e-05,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),30,30,42.715619,42.71550246610433,1.17e-04,3.04e-03,1,
+Figure 5A,comprehension score (y),30,30,15.642028,15.642024311231342,3.69e-06,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),31,31,43.891839,43.891766314417715,7.27e-05,3.04e-03,1,
+Figure 5A,comprehension score (y),31,31,21.944625,21.944646780492075,-2.18e-05,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),32,32,41.374608,41.374329525692346,2.78e-04,3.04e-03,1,
+Figure 5A,comprehension score (y),32,32,17.686852,17.68681073445195,4.13e-05,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),33,33,25.916412,25.916344413011778,6.76e-05,3.04e-03,1,
+Figure 5A,comprehension score (y),33,33,14.487413,14.487385889607344,2.71e-05,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),34,34,33.044110,33.04403852321842,7.15e-05,3.04e-03,1,
+Figure 5A,comprehension score (y),34,34,14.272255,14.272281226362814,-2.62e-05,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),35,35,22.000038,22.0,3.80e-05,3.04e-03,0,held at the bound 22 or 63
+Figure 5A,comprehension score (y),35,35,19.595589,19.595569398216213,1.96e-05,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),36,36,47.857280,47.856989112205824,2.91e-04,3.04e-03,1,
+Figure 5A,comprehension score (y),36,36,19.548182,19.54818260905377,-6.09e-07,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),37,37,35.191230,35.19113504406844,9.50e-05,3.04e-03,1,
+Figure 5A,comprehension score (y),37,37,12.608262,12.608343474347468,-8.15e-05,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),38,38,43.206397,43.206224054618154,1.73e-04,3.04e-03,1,
+Figure 5A,comprehension score (y),38,38,10.999858,11.0,-1.42e-04,1.10e-03,0,held at the bound 11 or 26
+Figure 5A,cross-AOI scanning frequency (x),39,39,51.531177,51.53094192057242,2.35e-04,3.04e-03,1,
+Figure 5A,comprehension score (y),39,39,21.784995,21.785019338057968,-2.43e-05,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),40,40,32.078161,32.07806972174498,9.13e-05,3.04e-03,1,
+Figure 5A,comprehension score (y),40,40,17.561598,17.5616494959907,-5.15e-05,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),41,41,39.220335,39.22018769632102,1.47e-04,3.04e-03,1,
+Figure 5A,comprehension score (y),41,41,10.999858,11.0,-1.42e-04,1.10e-03,0,held at the bound 11 or 26
+Figure 5A,cross-AOI scanning frequency (x),42,42,49.158511,49.15830804466106,2.03e-04,3.04e-03,1,
+Figure 5A,comprehension score (y),42,42,19.781745,19.781775121550947,-3.01e-05,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),43,43,24.230441,24.23042720192663,1.38e-05,3.04e-03,1,
+Figure 5A,comprehension score (y),43,43,11.639268,11.639251807587797,1.62e-05,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),44,44,24.785454,24.78543965779696,1.43e-05,3.04e-03,1,
+Figure 5A,comprehension score (y),44,44,18.597303,18.59729070931455,1.23e-05,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),45,45,32.878427,32.87832095696471,1.06e-04,3.04e-03,1,
+Figure 5A,comprehension score (y),45,45,10.999858,11.0,-1.42e-04,1.10e-03,0,held at the bound 11 or 26
+Figure 5A,cross-AOI scanning frequency (x),46,46,22.411818,22.411808955346228,9.04e-06,3.04e-03,1,
+Figure 5A,comprehension score (y),46,46,17.679099,17.679106660477792,-7.66e-06,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),47,47,61.571001,61.57074962372795,2.51e-04,3.04e-03,1,
+Figure 5A,comprehension score (y),47,47,19.572707,19.572813533753408,-1.07e-04,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),48,48,51.840516,51.84028731700773,2.29e-04,3.04e-03,1,
+Figure 5A,comprehension score (y),48,48,25.999986,26.0,-1.40e-05,1.10e-03,0,held at the bound 11 or 26
+Figure 5A,cross-AOI scanning frequency (x),49,49,45.389413,45.38921393690106,1.99e-04,3.04e-03,1,
+Figure 5A,comprehension score (y),49,49,15.255761,15.255773977226653,-1.30e-05,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),50,50,56.261750,56.261619702778795,1.30e-04,3.04e-03,1,
+Figure 5A,comprehension score (y),50,50,17.180881,17.180880932759422,6.72e-08,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),51,51,50.595100,50.59495957064553,1.40e-04,3.04e-03,1,
+Figure 5A,comprehension score (y),51,51,20.247697,20.247701701409337,-4.70e-06,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),52,52,31.961207,31.9611626884019,4.43e-05,3.04e-03,1,
+Figure 5A,comprehension score (y),52,52,22.460426,22.460477729423943,-5.17e-05,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),53,53,63.000289,63.0,2.89e-04,3.04e-03,0,held at the bound 22 or 63
+Figure 5A,comprehension score (y),53,53,25.999986,26.0,-1.40e-05,1.10e-03,0,held at the bound 11 or 26
+Figure 5A,cross-AOI scanning frequency (x),54,54,44.008946,44.00877729423976,1.69e-04,3.04e-03,1,
+Figure 5A,comprehension score (y),54,54,19.540463,19.5404699562032,-6.96e-06,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),55,55,49.086730,49.08650650791343,2.23e-04,3.04e-03,1,
+Figure 5A,comprehension score (y),55,55,21.108985,21.109011641045747,-2.66e-05,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),56,56,55.507108,55.50698529691911,1.23e-04,3.04e-03,1,
+Figure 5A,comprehension score (y),56,56,25.999986,26.0,-1.40e-05,1.10e-03,0,held at the bound 11 or 26
+Figure 5A,cross-AOI scanning frequency (x),57,57,31.294136,31.294052890882153,8.31e-05,3.04e-03,1,
+Figure 5A,comprehension score (y),57,57,15.430065,15.430014945756831,5.01e-05,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),58,58,31.773900,31.773793825530973,1.06e-04,3.04e-03,1,
+Figure 5A,comprehension score (y),58,58,15.191325,15.1913843714092,-5.94e-05,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),59,59,30.608054,30.60796673918963,8.73e-05,3.04e-03,1,
+Figure 5A,comprehension score (y),59,59,10.999858,11.0,-1.42e-04,1.10e-03,0,held at the bound 11 or 26
+Figure 5A,cross-AOI scanning frequency (x),60,60,42.410996,42.4109014782226,9.45e-05,3.04e-03,1,
+Figure 5A,comprehension score (y),60,60,10.999858,11.0,-1.42e-04,1.10e-03,0,held at the bound 11 or 26
+Figure 5A,cross-AOI scanning frequency (x),61,61,53.572904,53.57261910294926,2.85e-04,3.04e-03,1,
+Figure 5A,comprehension score (y),61,61,23.637446,23.637497451486947,-5.15e-05,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),62,62,31.456412,31.45633856923945,7.34e-05,3.04e-03,1,
+Figure 5A,comprehension score (y),62,62,21.186098,21.186149765923364,-5.18e-05,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),63,63,43.225710,43.22561962503209,9.04e-05,3.04e-03,1,
+Figure 5A,comprehension score (y),63,63,21.338910,21.33891680015526,-6.80e-06,1.10e-03,1,
+Figure 5A,cross-AOI scanning frequency (x),64,64,39.697027,39.69686816080263,1.59e-04,3.04e-03,1,
+Figure 5A,comprehension score (y),64,64,16.132990,16.1330163263401,-2.63e-05,1.10e-03,1,
+Figure 5B,cross-AOI scanning frequency (x); younger,1,1,33.392173,33.39147695434685,6.96e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,1,1,13.132428,13.13242771816144,2.82e-07,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); younger,2,4,49.753639,49.752712818491794,9.26e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,2,4,22.800692,22.800702860522808,-1.09e-05,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); younger,3,5,38.491683,38.49102741654379,6.56e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,3,5,15.010870,15.010844936874609,2.51e-05,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); younger,4,6,59.799610,59.79863546041379,9.75e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,4,6,19.854591,19.854551956231617,3.90e-05,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); younger,5,7,51.989574,51.98868126205081,8.93e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,5,7,20.035239,20.03519132571749,4.77e-05,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); younger,6,9,52.779500,52.77856873126498,9.31e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,6,9,23.973971,23.974039236591864,-6.82e-05,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); younger,7,11,54.451454,54.450640571404286,8.13e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,7,11,15.940831,15.940805155341494,2.58e-05,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); younger,8,14,22.000609,22.0,6.09e-04,3.02e-03,0,held at the bound 22 or 63
+Figure 5B,comprehension score (y); younger,8,14,10.999922,11.0,-7.80e-05,1.09e-03,0,held at the bound 11 or 26
+Figure 5B,cross-AOI scanning frequency (x); younger,9,15,63.001066,63.0,1.07e-03,3.02e-03,0,held at the bound 22 or 63
+Figure 5B,comprehension score (y); younger,9,15,17.067381,17.067332087031897,4.89e-05,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); younger,10,16,47.248798,47.24781158433225,9.86e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,10,16,19.637722,19.637721204755298,7.95e-07,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); younger,11,17,39.659567,39.6586593675965,9.08e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,11,17,16.956912,16.956954749319227,-4.27e-05,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); younger,12,18,28.579405,28.57883696884822,5.68e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,12,18,14.992512,14.992505848621413,6.15e-06,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); younger,13,19,34.109650,34.10905710848393,5.93e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,13,19,15.060603,15.06063178102126,-2.88e-05,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); younger,14,20,34.797191,34.79650180581915,6.89e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,14,20,20.403482,20.403502013216357,-2.00e-05,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); younger,15,21,52.496225,52.49526813052147,9.57e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,15,21,17.929384,17.929374407796985,9.59e-06,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); younger,16,22,46.715068,46.71423012358238,8.38e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,16,22,14.109781,14.10976211780691,1.89e-05,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); younger,17,23,58.603608,58.602776337492415,8.32e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,17,23,19.935920,19.935993398426888,-7.34e-05,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); younger,18,24,41.876743,41.87608101051547,6.62e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,18,24,22.402165,22.40223758650401,-7.26e-05,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); younger,19,25,22.000609,22.0,6.09e-04,3.02e-03,0,held at the bound 22 or 63
+Figure 5B,comprehension score (y); younger,19,25,12.237492,12.237490206639226,1.79e-06,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); younger,20,27,55.493197,55.49236327136057,8.34e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,20,27,21.029454,21.029491291048444,-3.73e-05,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); younger,21,28,44.432249,44.43145286026055,7.96e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,21,28,17.248289,17.24827583295686,1.32e-05,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); younger,22,29,50.266337,50.26548831572165,8.49e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,22,29,23.326920,23.32697519742849,-5.52e-05,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); younger,23,30,42.716277,42.71550246610433,7.75e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,23,30,15.642098,15.642024311231342,7.37e-05,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); younger,24,31,43.892473,43.891766314417715,7.07e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,24,31,21.944640,21.944646780492075,-6.78e-06,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); younger,25,32,41.375234,41.374329525692346,9.04e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,25,32,17.686849,17.68681073445195,3.83e-05,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); younger,26,33,25.916972,25.916344413011778,6.28e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,26,33,14.487442,14.487385889607344,5.61e-05,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); younger,27,37,35.191926,35.19113504406844,7.91e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,27,37,12.608342,12.608343474347468,-1.47e-06,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); younger,28,38,43.207055,43.206224054618154,8.31e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,28,38,10.999922,11.0,-7.80e-05,1.09e-03,0,held at the bound 11 or 26
+Figure 5B,cross-AOI scanning frequency (x); younger,29,40,32.078800,32.07806972174498,7.30e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,29,40,17.561611,17.5616494959907,-3.85e-05,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); younger,30,41,39.220966,39.22018769632102,7.78e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,30,41,10.999922,11.0,-7.80e-05,1.09e-03,0,held at the bound 11 or 26
+Figure 5B,cross-AOI scanning frequency (x); younger,31,42,49.159267,49.15830804466106,9.59e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,31,42,19.781718,19.781775121550947,-5.71e-05,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); younger,32,43,24.230945,24.23042720192663,5.18e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,32,43,11.639326,11.639251807587797,7.42e-05,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); younger,33,45,32.879010,32.87832095696471,6.89e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,33,45,10.999922,11.0,-7.80e-05,1.09e-03,0,held at the bound 11 or 26
+Figure 5B,cross-AOI scanning frequency (x); younger,34,47,61.571845,61.57074962372795,1.10e-03,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,34,47,19.572785,19.572813533753408,-2.85e-05,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); younger,35,48,51.841047,51.84028731700773,7.60e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,35,48,25.999946,26.0,-5.40e-05,1.09e-03,0,held at the bound 11 or 26
+Figure 5B,cross-AOI scanning frequency (x); younger,36,49,45.390050,45.38921393690106,8.36e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,36,49,15.255778,15.255773977226653,4.02e-06,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); younger,37,50,56.262404,56.261619702778795,7.84e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,37,50,17.180901,17.180880932759422,2.01e-05,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); younger,38,55,49.087274,49.08650650791343,7.67e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,38,55,21.109003,21.109011641045747,-8.64e-06,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); younger,39,57,31.294768,31.294052890882153,7.15e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,39,57,15.430037,15.430014945756831,2.21e-05,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); younger,40,58,31.774511,31.773793825530973,7.17e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,40,58,15.191339,15.1913843714092,-4.54e-05,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); younger,41,59,30.608750,30.60796673918963,7.83e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,41,59,10.999922,11.0,-7.80e-05,1.09e-03,0,held at the bound 11 or 26
+Figure 5B,cross-AOI scanning frequency (x); younger,42,60,42.411683,42.4109014782226,7.82e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,42,60,10.999922,11.0,-7.80e-05,1.09e-03,0,held at the bound 11 or 26
+Figure 5B,cross-AOI scanning frequency (x); younger,43,61,53.573511,53.57261910294926,8.92e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,43,61,23.637426,23.637497451486947,-7.15e-05,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); younger,44,62,31.457053,31.45633856923945,7.14e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,44,62,21.186082,21.186149765923364,-6.78e-05,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); younger,45,64,39.697681,39.69686816080263,8.13e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); younger,45,64,16.133009,16.1330163263401,-7.33e-06,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); older,1,2,44.015730,44.01492721229844,8.03e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); older,1,2,18.820863,18.820873735475082,-1.07e-05,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); older,2,8,33.961133,33.96028352505308,8.49e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); older,2,8,18.702057,18.70202712097499,2.99e-05,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); older,3,12,22.000609,22.0,6.09e-04,3.02e-03,0,held at the bound 22 or 63
+Figure 5B,comprehension score (y); older,3,12,17.800044,17.799996180629233,4.78e-05,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); older,4,13,36.431040,36.43030107874513,7.39e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); older,4,13,18.395872,18.39589943803399,-2.74e-05,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); older,5,34,33.044618,33.04403852321842,5.79e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); older,5,34,14.272328,14.272281226362814,4.68e-05,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); older,6,35,22.000609,22.0,6.09e-04,3.02e-03,0,held at the bound 22 or 63
+Figure 5B,comprehension score (y); older,6,35,19.595619,19.595569398216213,4.96e-05,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); older,7,36,47.857843,47.856989112205824,8.54e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); older,7,36,19.548195,19.54818260905377,1.24e-05,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); older,8,44,24.785994,24.78543965779696,5.54e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); older,8,44,18.597314,18.59729070931455,2.33e-05,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); older,9,51,50.595744,50.59495957064553,7.84e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); older,9,51,20.247731,20.247701701409337,2.93e-05,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); older,10,53,63.001066,63.0,1.07e-03,3.02e-03,0,held at the bound 22 or 63
+Figure 5B,comprehension score (y); older,10,53,25.999946,26.0,-5.40e-05,1.09e-03,0,held at the bound 11 or 26
+Figure 5B,cross-AOI scanning frequency (x); older,11,54,44.009531,44.00877729423976,7.54e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); older,11,54,19.540447,19.5404699562032,-2.30e-05,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,cross-AOI scanning frequency (x); older,12,56,55.508022,55.50698529691911,1.04e-03,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); older,12,56,25.999946,26.0,-5.40e-05,1.09e-03,0,held at the bound 11 or 26
+Figure 5B,cross-AOI scanning frequency (x); older,13,63,43.226413,43.22561962503209,7.93e-04,3.02e-03,1,paired with the nearest Figure 5A dot
+Figure 5B,comprehension score (y); older,13,63,21.338936,21.33891680015526,1.92e-05,1.09e-03,1,paired with the nearest Figure 5A dot
+Figure 4A,age in months (x),1,11,72.473406,72.47344336880346,-3.74e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),2,43,72.790911,72.79093598565002,-2.50e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),3,59,73.040198,73.04022764494238,-2.96e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),4,30,73.068337,73.06835949255995,-2.25e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),5,7,73.335919,73.33592307986859,-4.08e-06,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),6,33,73.496170,73.49618663866143,-1.66e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),7,57,74.035311,74.03532754719414,-1.65e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),8,38,74.246453,74.24645862214683,-5.62e-06,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),9,41,74.806870,74.80687940142991,-9.40e-06,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),10,22,75.208338,75.20835879499697,-2.08e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),11,6,75.587879,75.58787396773266,5.03e-06,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),12,5,75.588418,75.58842873017603,-1.07e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),13,32,75.922046,75.9220548448077,-8.84e-06,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),14,15,76.181987,76.18197424576331,1.28e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),15,16,76.218276,76.21830372662897,-2.77e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),16,50,76.251647,76.25165247708712,-5.48e-06,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),17,58,76.507593,76.50760583564033,-1.28e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),18,27,76.592506,76.59249698964227,9.01e-06,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),19,14,76.883788,76.88379954560035,-1.15e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),20,45,77.951925,77.95193957680038,-1.46e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),21,62,78.241052,78.2410277307996,2.43e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),22,20,78.698260,78.69827022455496,-1.02e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),23,23,78.719316,78.71932691631002,-1.09e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),24,17,78.997581,78.99757158806936,9.41e-06,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),25,37,79.006128,79.00611669098753,1.13e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),26,47,79.169342,79.16935475005646,-1.28e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),27,60,79.482600,79.48259760755508,2.39e-06,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),28,64,80.205344,80.20532651395256,1.75e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),29,24,80.426346,80.42632239575491,2.36e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),30,1,80.614453,80.61442273348933,3.03e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),31,61,80.939600,80.93957766285808,2.23e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),32,19,81.934745,81.93473542876866,9.57e-06,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),33,40,82.123470,82.12350735601083,-3.74e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),34,25,82.489630,82.48960963699183,2.04e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),35,42,83.389083,83.38906893255921,1.41e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),36,28,83.827457,83.82739208351306,6.49e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),37,48,83.961582,83.96156448708965,1.75e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),38,18,84.069372,84.06939792754147,-2.59e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),39,49,84.574331,84.57433642489544,-5.42e-06,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),40,29,85.625585,85.62553508382697,4.99e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),41,55,85.751718,85.75169951265497,1.85e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),42,4,85.769219,85.76914513653185,7.39e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),43,9,85.825677,85.8256452700938,3.17e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),44,31,85.973593,85.97353159373309,6.14e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),45,21,86.072662,86.07261657861473,4.54e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),46,46,87.238078,87.23801254014158,6.55e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),47,39,87.737412,87.7373596097796,5.24e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),48,10,88.285718,88.28566928930904,4.87e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),49,3,88.835925,88.83586066166231,6.43e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),50,52,89.828123,89.82805493730564,6.81e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),51,26,90.059113,90.05904711203931,6.59e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),52,36,90.593247,90.5931390066786,1.08e-04,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),53,63,91.060999,91.06096271049438,3.63e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),54,13,91.146227,91.1461807384097,4.63e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),55,8,91.922102,91.9220513528235,5.06e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),56,54,92.581083,92.58102905983593,5.39e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),57,44,92.914390,92.91436924781199,2.08e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),58,56,93.203185,93.20310740553168,7.76e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),59,53,93.608569,93.60847565597635,9.33e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),60,34,93.824418,93.82436735682666,5.06e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),61,2,93.866494,93.86642904742807,6.50e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),62,35,94.209651,94.20953676071487,1.14e-04,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),63,51,94.300508,94.30044643858484,6.16e-05,1.59e-03,1,paired by rank (both sorted)
+Figure 4A,age in months (x),64,12,94.308039,94.30792659972587,1.12e-04,1.59e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),1,11,72.473516,72.47344336880346,7.26e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),2,43,72.790953,72.79093598565002,1.70e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),3,59,73.040253,73.04022764494238,2.54e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),4,30,73.068418,73.06835949255995,5.85e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),5,7,73.335946,73.33592307986859,2.29e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),6,33,73.496254,73.49618663866143,6.74e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),7,57,74.035329,74.03532754719414,1.45e-06,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),8,38,74.246532,74.24645862214683,7.34e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),9,41,74.806872,74.80687940142991,-7.40e-06,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),10,22,75.208311,75.20835879499697,-4.78e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),11,6,75.587859,75.58787396773266,-1.50e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),12,5,75.588499,75.58842873017603,7.03e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),13,32,75.922093,75.9220548448077,3.82e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),14,15,76.181955,76.18197424576331,-1.92e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),15,16,76.218275,76.21830372662897,-2.87e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),16,50,76.251704,76.25165247708712,5.15e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),17,58,76.507552,76.50760583564033,-5.38e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),18,27,76.592515,76.59249698964227,1.80e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),19,14,76.883821,76.88379954560035,2.15e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),20,45,77.951934,77.95193957680038,-5.58e-06,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),21,62,78.241045,78.2410277307996,1.73e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),22,20,78.698354,78.69827022455496,8.38e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),23,23,78.719302,78.71932691631002,-2.49e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),24,17,78.997568,78.99757158806936,-3.59e-06,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),25,37,79.006191,79.00611669098753,7.43e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),26,47,79.169409,79.16935475005646,5.42e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),27,60,79.482620,79.48259760755508,2.24e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),28,64,80.205282,80.20532651395256,-4.45e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),29,24,80.426398,80.42632239575491,7.56e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),30,1,80.614402,80.61442273348933,-2.07e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),31,61,80.939549,80.93957766285808,-2.87e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),32,19,81.934766,81.93473542876866,3.06e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),33,40,82.123571,82.12350735601083,6.36e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),34,25,82.489677,82.48960963699183,6.74e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),35,42,83.389051,83.38906893255921,-1.79e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),36,28,83.827464,83.82739208351306,7.19e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),37,48,83.961550,83.96156448708965,-1.45e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),38,18,84.069390,84.06939792754147,-7.93e-06,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),39,49,84.574382,84.57433642489544,4.56e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),40,29,85.625617,85.62553508382697,8.19e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),41,55,85.751700,85.75169951265497,4.87e-07,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),42,4,85.769127,85.76914513653185,-1.81e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),43,9,85.825623,85.8256452700938,-2.23e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),44,31,85.973611,85.97353159373309,7.94e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),45,21,86.072672,86.07261657861473,5.54e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),46,46,87.237973,87.23801254014158,-3.95e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),47,39,87.737364,87.7373596097796,4.39e-06,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),48,10,88.285702,88.28566928930904,3.27e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),49,3,88.835959,88.83586066166231,9.83e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),50,52,89.828134,89.82805493730564,7.91e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),51,26,90.059040,90.05904711203931,-7.11e-06,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),52,36,90.593139,90.5931390066786,-6.68e-09,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),53,63,91.060976,91.06096271049438,1.33e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),54,13,91.146277,91.1461807384097,9.63e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),55,8,91.922142,91.9220513528235,9.06e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),56,54,92.581025,92.58102905983593,-4.06e-06,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),57,44,92.914317,92.91436924781199,-5.22e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),58,56,93.203125,93.20310740553168,1.76e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),59,53,93.608592,93.60847565597635,1.16e-04,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),60,34,93.824439,93.82436735682666,7.16e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),61,2,93.866520,93.86642904742807,9.10e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),62,35,94.209559,94.20953676071487,2.22e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),63,51,94.300455,94.30044643858484,8.56e-06,1.60e-03,1,paired by rank (both sorted)
+Figure 4B,age in months (x),64,12,94.307975,94.30792659972587,4.84e-05,1.60e-03,1,paired by rank (both sorted)
+Figure 6B,comprehension score (y),1,1,14.197153,14.197090506552158,6.25e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),1,1,1.004273,1.004269608315825,3.39e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),2,2,20.138858,20.13879815930281,5.98e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),2,2,0.964099,0.9640924224974763,6.58e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),3,3,20.598619,20.598561447814184,5.76e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),3,3,1.030229,1.030219698075404,9.30e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),4,4,17.898928,17.898869773379516,5.82e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),4,4,0.957456,0.9574550643679771,9.36e-07,1.87e-04,1,
+Figure 6B,comprehension score (y),5,5,12.261583,12.261509995116802,7.30e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),5,5,1.048692,1.0486886936600517,3.31e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),6,6,14.260695,14.260629864788338,6.51e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),6,6,1.027234,1.0272244769296657,9.52e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),7,7,10.987572,10.987526218815837,4.58e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),7,7,0.969874,0.9698715681534172,2.43e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),8,8,20.350916,20.350836530705358,7.95e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),8,8,0.950552,0.9505522117123603,-2.12e-07,1.87e-04,1,
+Figure 6B,comprehension score (y),9,9,17.219156,17.21912927167814,2.67e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),9,9,1.031553,1.0315461428454835,6.86e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),10,10,19.665148,19.665092795176022,5.52e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),10,10,1.020694,1.0206857343847617,8.27e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),11,11,13.972025,13.971948303058046,7.67e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),11,11,1.022905,1.0229007168040987,4.28e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),12,12,24.269812,24.269771481478912,4.05e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),12,12,1.027131,1.0271270346685946,3.97e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),13,13,24.153706,24.153651972892032,5.40e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),13,13,0.957410,0.957404465173409,5.53e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),14,14,15.949064,15.949028076044687,3.59e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),14,14,0.985856,0.9858465728544272,9.43e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),15,15,11.777552,11.77742586351992,1.26e-04,1.23e-03,1,
+Figure 6B,sideways spread (x),15,15,0.961590,0.961586905952513,3.09e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),16,16,13.594051,13.593981107178346,6.99e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),16,16,1.036312,1.0363103425875593,1.66e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),17,17,16.532455,16.532440051879018,1.49e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),17,17,1.012334,1.0123298126827558,4.19e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),18,18,16.220857,16.220785995192486,7.10e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),18,18,0.983095,0.9830898024852649,5.20e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),19,19,13.678177,13.678087468365405,8.95e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),19,19,0.956356,0.9563558350286023,1.65e-07,1.87e-04,1,
+Figure 6B,comprehension score (y),20,20,17.766067,17.76595868541542,1.08e-04,1.23e-03,1,
+Figure 6B,sideways spread (x),20,20,0.981107,0.9810982321715662,8.77e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),21,21,14.743326,14.743229822781842,9.62e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),21,21,0.982526,0.9825183322026747,7.67e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),22,22,11.053513,11.053444804328434,6.82e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),22,22,1.022970,1.0229606178338064,9.38e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),23,23,15.268171,15.268100246526764,7.08e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),23,23,1.013761,1.0137557471355214,5.25e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),24,24,16.198663,16.198649552863326,1.34e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),24,24,1.038728,1.0387212742576326,6.73e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),25,25,20.701748,20.70169960493299,4.84e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),25,25,0.997229,0.997221492516195,7.51e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),26,26,13.084982,13.084886168228337,9.58e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),26,26,0.961963,0.9619594245938302,3.58e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),27,27,16.860710,16.86062697303436,8.30e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),27,27,1.021328,1.0213244787222995,3.52e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),28,28,17.630107,17.630059631403974,4.74e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),28,28,1.026086,1.0260785048616898,7.50e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),29,29,8.768255,8.768179627546498,7.54e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),29,29,1.006130,1.0061277197569496,2.28e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),30,30,20.305897,20.305832987915963,6.40e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),30,30,2.027103,2.027096717995456,6.28e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),31,31,13.729868,13.729809310557274,5.87e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),31,31,1.999384,1.999379559636439,4.44e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),32,32,16.781077,16.78105231327435,2.47e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),32,32,2.002277,2.0022732829381993,3.72e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),33,33,27.788170,27.788109392853595,6.06e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),33,33,1.992760,1.992754101835855,5.90e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),34,34,25.784462,25.784412146752828,4.99e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),34,34,1.952549,1.9525419126744095,7.09e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),35,35,22.347672,22.347614026464008,5.80e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),35,35,1.960797,1.9607891426993305,7.86e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),36,36,17.585862,17.585776516104765,8.55e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),36,36,1.953146,1.9531429185686735,3.08e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),37,37,14.216262,14.21621490191156,4.71e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),37,37,2.013640,2.013641041126378,-1.04e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),38,38,20.278745,20.278691938690308,5.31e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),38,38,1.981443,1.9814355981076326,7.40e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),39,39,17.271036,17.27098295039791,5.30e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),39,39,2.000858,2.00085706911647,9.31e-07,1.87e-04,1,
+Figure 6B,comprehension score (y),40,40,12.010886,12.010755502346036,1.30e-04,1.23e-03,1,
+Figure 6B,sideways spread (x),40,40,2.040762,2.0407566473926093,5.35e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),41,41,18.250851,18.250824715615042,2.63e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),41,41,1.974931,1.9749292229148876,1.78e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),42,42,14.108469,14.108397197272446,7.18e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),42,42,1.991043,1.991038292303563,4.71e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),43,43,23.706952,23.706905367015324,4.66e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),43,43,2.025563,2.025555113854305,7.89e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),44,44,16.115960,16.115854254474783,1.06e-04,1.23e-03,1,
+Figure 6B,sideways spread (x),44,44,1.972888,1.9728798165491623,8.18e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),45,45,21.563628,21.563585570741026,4.24e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),45,45,1.957699,1.9576979909828793,1.01e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),46,46,15.797343,15.797304493281317,3.85e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),46,46,1.978980,1.9789751452913769,4.85e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),47,47,18.553572,18.55347754737419,9.45e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),47,47,1.966124,1.9661221287254005,1.87e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),48,48,19.104470,19.104398866957283,7.11e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),48,48,2.042973,2.042969765234257,3.23e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),49,49,21.044192,21.044145337435996,4.67e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),49,49,3.030816,3.0308120379564416,3.96e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),50,50,27.008000,27.007948034900423,5.20e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),50,50,3.013341,3.013340375651042,6.24e-07,1.87e-04,1,
+Figure 6B,comprehension score (y),51,51,23.755432,23.75538422270306,4.78e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),51,51,3.037151,3.037146059018772,4.94e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),52,52,24.712443,24.71239960594197,4.34e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),52,52,3.030377,3.0303672076899115,9.79e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),53,53,26.891322,26.89125802339518,6.40e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),53,53,2.968662,2.9686570058886037,4.99e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),54,54,22.757735,22.757690243493247,4.48e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),54,54,3.039260,3.039255899848998,4.10e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),55,55,24.347505,24.347465348904585,3.97e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),55,55,3.003937,3.003934224191565,2.78e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),56,56,18.504016,18.503947092735416,6.89e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),56,56,3.030750,3.0307440155164063,5.98e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),57,57,19.503458,19.503400177107615,5.78e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),57,57,3.039614,3.0396091299923493,4.87e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),58,58,15.368191,15.368136653262642,5.43e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),58,58,2.981807,2.9818003474971864,6.65e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),59,59,19.879922,19.879862643260644,5.94e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),59,59,2.961011,2.9610051924527676,5.81e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),60,60,20.730103,20.73003339572256,6.96e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),60,60,2.972794,2.9727935162541943,4.84e-07,1.87e-04,1,
+Figure 6B,comprehension score (y),61,61,20.039731,20.039670138396687,6.09e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),61,61,2.992713,2.9927107788626257,2.22e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),62,62,24.515266,24.515207456505877,5.85e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),62,62,3.031805,3.0318014765922494,3.52e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),63,63,19.757451,19.75737887743061,7.21e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),63,63,3.036078,3.036073058325634,4.94e-06,1.87e-04,1,
+Figure 6B,comprehension score (y),64,64,19.986121,19.98607274880349,4.83e-05,1.23e-03,1,
+Figure 6B,sideways spread (x),64,64,2.950702,2.950695213053119,6.79e-06,1.87e-04,1,
